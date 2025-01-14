@@ -1,0 +1,30 @@
+{
+  "Version": 3,
+  "ListAllProjects": true,
+  "MultiProjectConfigurations": {
+    "Server + Client": {
+      "Projects": {
+        "maERP.Server": {
+          "SolutionConfiguration": "Debug",
+          "SolutionPlatform": "x64s"
+        },
+        "maERP.Client": {
+          "SolutionConfiguration": "Debug",
+          "SolutionPlatform": "x64s"
+        }
+      }
+    },
+    "Server + Web": {
+      "Projects": {
+        "maERP.Server": {
+          "SolutionConfiguration": "Debug",
+          "SolutionPlatform": "x64s"
+        },
+        "maERP.Client": {
+          "SolutionConfiguration": "Debug",
+          "SolutionPlatform": "x64s"
+        }
+      }
+    }
+  }
+}
